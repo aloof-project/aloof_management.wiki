@@ -34,7 +34,7 @@ roslaunch mongodb_store mongodb_store.launch db_path:=$HOME/datacentres/aloof
 # Simulator
 roslaunch strands_morse aloof_morse.launch
 # UI components (which allow the navigation components below to interact with the user if necessary)
-roslaunch strands_bringup strands_ui.launch
+roslaunch strands_ui strands_ui.launch
 # Continuous and topological navigation
 roslaunch strands_bringup strands_navigation.launch map:=`rospack find strands_morse`/aloof/maps/cropped.yaml no_go_map:=`rospack find strands_morse`/aloof/maps/cropped.yaml topological_map:=aloof
 ```
