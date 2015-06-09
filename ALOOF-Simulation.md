@@ -39,6 +39,10 @@ roslaunch strands_bringup strands_ui.launch
 roslaunch strands_bringup strands_navigation.launch map:=`rospack find strands_morse`/aloof/maps/cropped.yaml no_go_map:=`rospack find strands_morse`/aloof/maps/cropped.yaml topological_map:=aloof
 ```
 
+You can then visualise things with:
 
+```bash
+rviz -d  `rospack find strands_morse`/aloof/launch/aloof.rviz
+```
 
 
